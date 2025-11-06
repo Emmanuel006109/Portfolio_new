@@ -59,7 +59,8 @@ body{
 
 .home{
     height: 100vh;
-    background-image: url(../) no-repeat;
+    background-image: url(/image/imgf.jpg) ;
+    background-repeat: no-repeat;
     background-position: right;
     background-size: contain;
     display: flex;
